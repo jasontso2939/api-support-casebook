@@ -1,7 +1,7 @@
 {
   "name": "api-support-casebook",
   "version": "1.0.0",
-  "description": "Five API support tickets worked end to end against a mock insurance-data API: logs, triage, root cause, fix, regression test, customer reply.",
+  "description": "Five simulated API support tickets worked end to end against a mock insurance-data API: logs, triage, root cause, fix, regression test, customer reply.",
   "type": "module",
   "private": true,
   "engines": { "node": ">=22.18" },

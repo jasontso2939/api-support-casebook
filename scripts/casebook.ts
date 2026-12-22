@@ -210,15 +210,15 @@ async function main() {
 <main><div class="wrap"><div class="card">${render(playbook.replace(/^# .*\n/, ''))}</div></div></main>`));
   const list = index.map(t => `<a class="t" href="tickets/${t.id}.html"><div class="row"><span class="id">${esc(t.id)}</span><span class="sev ${sevClass(t.severity)}">${esc(t.severity)}</span><span class="tag">${esc(t.area)}</span></div><h3>${esc(t.title)}</h3><p>${esc(t.pattern)}</p></a>`).join('\n');
   const tests = readdirSync('test').reduce((n, fn) => n + (readFileSync(`test/${fn}`, 'utf8').match(/^test\(/gm) ?? []).length, 0);
-  writeFileSync('docs/index.html', page('API Support Casebook', 'Five API support tickets worked end to end: logs, triage, root cause, fix, regression test, customer reply.', '', `
+  writeFileSync('docs/index.html', page('API Support Casebook', 'Five simulated API support tickets worked end to end: logs, triage, root cause, fix, regression test, customer reply.', '', `
 <header class="top"><div class="wrap"><div class="crumb">Jason Tso · portfolio project</div>
 <h1>API Support Casebook</h1>
-<p>Five support tickets against an insurance-data API, each worked end to end: read the logs, find the root cause, unblock the customer, ship a fix with a regression test, and write the reply. The API, the customer's integration and the logs are real code you can run.</p>
+<p>Five simulated support tickets against an insurance-data API, each worked end to end: read the logs, find the root cause, unblock the customer, ship a fix with a regression test, and write the reply. The API, the customer's integration and the logs are real code you can run.</p>
 <div class="pills"><a class="pill" style="text-decoration:none" href="${REPO}">Code on GitHub</a><a class="pill" style="text-decoration:none" href="playbook.html">Support playbook</a></div></div></header>
 <main><div class="wrap">
 <div class="grid"><div class="stat"><b>5</b><span>tickets, Sev 1 to Sev 3</span></div><div class="stat"><b>${tests}</b><span>automated tests</span></div><div class="stat"><b>5</b><span>log patterns the triage tool detects</span></div><div class="stat"><b>0</b><span>runtime dependencies</span></div></div>
 <h2>Why this exists</h2>
-<div class="card"><p>After a final-round interview for a customer success engineering role, the feedback was specific: I needed more hands-on API support experience. So I built the practice ground myself. Northwind is a mock insurance-data API with the behavior real tickets depend on: single-use authorization codes, environment-scoped keys, rate limits with <code>Retry-After</code>, signed webhooks, and a request ID on every log line. Contoso Rentals is a customer whose integration has five realistic bugs.</p></div>
+<div class="card"><p>I wanted more hands-on API support experience, so I built the practice ground myself, modeled on an insurance-data API. Northwind is a mock insurance-data API with the behavior real tickets depend on: single-use authorization codes, environment-scoped keys, rate limits with <code>Retry-After</code>, signed webhooks, and a request ID on every log line. Contoso Rentals is a customer whose integration has five realistic bugs.</p></div>
 <h2>The tickets</h2>
 <div class="tickets">${list}</div>
 <h2>How each ticket is worked</h2>
