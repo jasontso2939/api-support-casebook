@@ -1,6 +1,6 @@
 # API Support Casebook
 
-Five API support tickets, each worked end to end: read the logs, find the root cause, unblock the customer, ship a fix with a regression test, and write the reply. The API, the customer's integration, the logs and the tests are real code you can run.
+Five simulated API support tickets, each worked end to end: read the logs, find the root cause, unblock the customer, ship a fix with a regression test, and write the reply. The API, the customer's integration, the logs and the tests are real code you can run.
 
 **[Read the casebook](https://jasontso2939.github.io/api-support-casebook/)** · [Support playbook](PLAYBOOK.md)
 
@@ -8,7 +8,7 @@ Five API support tickets, each worked end to end: read the logs, find the root c
 
 ## Why I built this
 
-After a final-round interview for a customer success engineering role, the feedback was specific: I needed more hands-on API support experience. So I built the practice ground myself, modeled on the kind of insurance-data API I'd been preparing to support.
+I wanted more hands-on API support experience, so I built the practice ground myself, modeled on an insurance-data API.
 
 ## What's in it
 
